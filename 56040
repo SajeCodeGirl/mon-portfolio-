@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | SajeCodeGirl</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navigation">
+            <a class="logo" href="#accueil">SajeCodeGirl</a>
+
+            <ul class="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section id="accueil" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">
+                    Bienvenue dans mon univers numérique
+                </p>
+
+                <h1>Bonjour, je suis
+                    <span>SajeCodeGirl</span>
+                </h1>
+
+                <h2>Étudiante en génie informatique</h2>
+
+                <p>
+                    Passionnée par la technologie,
+                    la création et l'apprentissage.
+                </p>
+
+                <a class="button" href="#projets">
+                    Découvrir mes projets
+                </a>
+            </div>
+
+            <img class="hero-image"
+                 src="images/accueil.png"
+                 alt="Espace de travail dédié à la programmation">
+        </section>
+
+        <!-- A PROPOS -->
+        <section id="apropos" class="section about">
+
+            <div>
+                <p class="eyebrow">Qui suis-je ?</p>
+
+                <h2>À propos de moi</h2>
+
+                <p>
+                    Je suis étudiante en génie informatique.
+                    J'aime apprendre, créer des programmes et
+                    découvrir de nouvelles possibilités dans
+                    le monde du numérique.
+
+                    Mon objectif est de développer mes compétences
+                    et de réaliser des projets utiles et créatifs.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- COMPETENCES -->
+        <section id="competences" class="section">
+
+            <p class="eyebrow">Ce que j'apprends</p>
+
+            <h2>Mes compétences</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span>HTML</span>
+                    <p>Structure des pages web</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>CSS</span>
+                    <p>Mise en forme des sites</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>JavaScript</span>
+                    <p>Premiers programmes interactifs</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>Python</span>
+                    <p>Logique et programmation</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>C</span>
+                    <p>Notions de programmation</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>SQL</span>
+                    <p>Gestion des bases de données</p>
+                </div>
+
+            </div>
+
+            <h3 class="subheading">
+                Qualités personnelles
+            </h3>
+
+            <div class="soft-skills">
+                <span>Créativité</span>
+                <span>Curiosité</span>
+                <span>Persévérance</span>
+                <span>Esprit d'équipe</span>
+            </div>
+
+        </section>
+
+        <!-- PROJETS -->
+        <section id="projets" class="section">
+
+            <p class="eyebrow">Mes réalisations</p>
+
+            <h2>Mes projets</h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <img src="images/projet-web.jpeg"
+                         alt="Illustration d'un projet de site web">
+
+                    <div class="project-content">
+                        <h3>Mon premier site web</h3>
+
+                        <p>
+                            Création d'une page web pour présenter
+                            des informations avec une mise en page agréable.
+                        </p>
+
+                        <p class="technology">
+                            Technologies : HTML, CSS
+                        </p>
+
+                        <a class="text-link" href="#contact">
+                            Voir le projet
+                        </a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <img src="images/projet-programmation.jpg"
+                         alt="Illustration de programmation Python">
+
+                    <div class="project-content">
+                        <h3>Programme de calcul</h3>
+
+                        <p>
+                            Réalisation d'un programme qui calcule
+                            une moyenne et indique le résultat.
+                        </p>
+
+                        <p class="technology">
+                            Technologie : Python / JavaScript
+                        </p>
+
+                        <a class="text-link" href="#contact">
+                            Voir le projet
+                        </a>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <img src="images/projet-sql.jpg"
+                         alt="Illustration d'une base de données">
+
+                    <div class="project-content">
+                        <h3>Exercices de base de données</h3>
+
+                        <p>
+                            Pratique des requêtes pour créer,
+                            consulter et organiser des données.
+                        </p>
+
+                        <p class="technology">
+                            Technologie : SQL
+                        </p>
+
+                        <a class="text-link" href="#contact">
+                            Voir le projet
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact">
+
+            <div class="contact-info">
+
+                <p class="eyebrow">Restons en contact</p>
+
+                <h2>Me contacter</h2>
+
+                <p>
+                    Email :
+                    <a href="mailto:jorcelles@gmail.com">
+                        jorcelles@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub :
+                    <a href="https://github.com/SajeCodeGirl"
+                       target="_blank"
+                       rel="noopener">
+                        Mon profil GitHub
+                    </a>
+                </p>
+
+            </div>
+
+            <form class="contact-form">
+
+                <label for="nom">Votre nom :</label>
+                <input type="text" id="nom"
+                       placeholder="Entrez votre nom">
+
+                <label for="email">Votre email :</label>
+                <input type="email" id="email"
+                       placeholder="Entrez votre email">
+
+                <label for="message">Votre message :</label>
+                <textarea id="message" rows="4"
+                          placeholder="Écrivez votre message"></textarea>
+
+                <button type="button" class="button">
+                    Envoyer
+                </button>
+
+                <p class="form-note">
+                    Formulaire de démonstration :
+                    il ne transmet pas de message.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 SajeCodeGirl — Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
